@@ -1,5 +1,5 @@
 import "./Popup.css";
-import userLogo from "./pramod.jpeg";
+import userLogo from "./aman.jpeg";
 
 const Popup = ({ onClose }) => {
   return (
@@ -15,7 +15,7 @@ const Popup = ({ onClose }) => {
           className="developer-photo"
         />
         <h3 className="popup-title">Developed & Deployed by:</h3>
-        <h1 className="developer-name ">Pramod Bhimrao Gawade</h1>
+        <h1 className="developer-name ">Aman Tohid Mujawar</h1>
         <p className="developer-message ">
           Learned so much during this OJT! This app showcases my independent
           coding and deployment skills
