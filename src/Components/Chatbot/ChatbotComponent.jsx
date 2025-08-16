@@ -4,7 +4,7 @@ import { getEmbeddings, cosineSimilarity } from "../../utils/aiservice"; // Path
 import { SIMILARITY_THRESHOLD } from "../../utils/constants"; // Path adjusted
 import "./Chatbot.css";
 import useOnlineStatus from "../../hooks/useOnlinesatus";
-import KNOWLEDGE_BASE_DATA from "../../data/KnowledgeBase.json";
+import KNOWLEDGE_BASE_DATA from "../../Data/KnowledgeBase.json";
 
 const ChatbotComponent = () => {
   const [messages, setMessages] = useState([
